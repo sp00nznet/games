@@ -17,7 +17,7 @@ The original freeform driving sensation! Winner of PC Zone's "Game of the Year" 
 ### Docker
 ```bash
 cd carmageddon
-./scripts/download-game.sh
+../pack-game.sh carmageddon /path/to/your/copy
 docker-compose up -d
 # Access at http://localhost:8084
 ```
@@ -42,7 +42,6 @@ This game contains mature content and was rated 18+ upon release. Player discret
 
 ## Resources
 
-- [Archive.org](https://archive.org/details/msdos_Carmageddon_Max_Pack_1998)
 - [GOG.com](https://www.gog.com/en/game/carmageddon_max_pack)
 - [Steam](https://store.steampowered.com/app/282010/Carmageddon_Max_Pack/)
 

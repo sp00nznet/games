@@ -27,8 +27,8 @@ Watch out for the Cyberchimps - throw bananas to stop them from stealing your pa
 # Enter directory
 cd gizmos-gadgets
 
-# Download and prepare the game
-./scripts/download-game.sh
+# Pack your own copy of the game (a folder or a zip)
+../pack-game.sh gizmos-gadgets /path/to/your/copy
 
 # Start with Docker Compose
 docker-compose up -d
@@ -71,14 +71,11 @@ Or manually:
 
 ## Getting the Game Files
 
-The game must be downloaded separately from Archive.org due to licensing:
-
-1. Visit: https://archive.org/details/msdos_Super_Solvers_Gizmos_and_Gadgets_1993
-2. Download the ZIP file
-3. Use the provided script to create a js-dos bundle:
+Bring your own copy of the game: nothing is included or downloaded. From the
+repository's root, pack its folder (or a zip of it) into a js-dos bundle:
 
 ```bash
-./scripts/download-game.sh
+./pack-game.sh gizmos-gadgets /path/to/your/copy
 ```
 
 Or manually create the bundle:
@@ -98,8 +95,6 @@ gizmos-gadgets/
 ├── nginx.conf              # Nginx configuration
 ├── game/                   # Game files directory
 │   └── gizmos.jsdos        # Game bundle (you provide this)
-├── scripts/
-│   └── download-game.sh    # Game download helper
 └── lxc/
     ├── create-lxc.sh       # LXC creation script
     ├── setup-inside-lxc.sh # In-container setup
@@ -130,11 +125,9 @@ gizmos-gadgets/
 
 ## Resources
 
-- [Archive.org - Gizmos & Gadgets (DOS)](https://archive.org/details/msdos_Super_Solvers_Gizmos_and_Gadgets_1993)
-- [Archive.org - Gizmos & Gadgets (Alt)](https://archive.org/details/gizmos__gadgets)
 - [js-dos Documentation](https://js-dos.com/v7/build/)
 - [DOSBox Configuration](https://www.dosbox.com/wiki/Dosbox.conf)
 
 ## License
 
-This project provides the infrastructure to run DOS games in browsers. The game itself (Gizmos & Gadgets) is copyrighted by The Learning Company. Download from Archive.org for personal/educational use.
+This project provides the infrastructure to run DOS games in browsers. The game itself (Gizmos & Gadgets) is copyrighted by The Learning Company. Use your own copy.

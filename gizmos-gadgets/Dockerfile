@@ -18,13 +18,9 @@ RUN mkdir -p /usr/share/nginx/html/game
 
 # Copy web files
 COPY index.html /usr/share/nginx/html/
-COPY scripts/ /opt/scripts/
 
 # Copy nginx config
 COPY nginx.conf /etc/nginx/conf.d/default.conf
-
-# Make scripts executable
-RUN chmod +x /opt/scripts/*.sh
 
 # Expose port
 EXPOSE 80

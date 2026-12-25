@@ -29,7 +29,7 @@ function header_info {
    _____ _                            ___      _____           _            _
   / ____(_)                          ( _ )    / ____|         | |          | |
  | |  __ _ _____  ___   ___  ___    / _ \/\ | |  __  __ _  __| | __ _  ___| |_ ___
- | | |_ | |_  / '_ ` _ \ / _ \/ __|  | (_>  < | | |_ |/ _\` |/ _\` |/ _\` |/ _ \ __/ __|
+ | | |_ | |_  / '_ \` _ \ / _ \/ __|  | (_>  < | | |_ |/ _\` |/ _\` |/ _\` |/ _ \ __/ __|
  | |__| | |/ /| | | | | | (_) \__ \   \___/\/ | |__| | (_| | (_| | (_| |  __/ |_\__ \\
   \_____|_/___|_| |_| |_|\___/|___/          \_____|\__,_|\__,_|\__, |\___|\__|___/
                                                                   __/ |
@@ -211,10 +211,10 @@ echo -e "Container ID: ${BL}$CTID${CL}"
 echo -e "IP Address:   ${BL}${IP:-'DHCP - check container'}${CL}"
 echo ""
 echo -e "${YW}Next Steps:${CL}"
-echo "1. Download the game from Archive.org:"
-echo "   https://archive.org/details/msdos_Super_Solvers_Gizmos_and_Gadgets_1993"
+echo "1. On your own machine, pack your copy of the game:"
+echo "   ./pack-game.sh gizmos-gadgets <folder-or-zip>"
 echo ""
-echo "2. Create jsdos bundle and copy to container:"
+echo "2. Copy the bundle to the container:"
 echo "   pct push $CTID gizmos.jsdos /var/www/gizmos-gadgets/game/gizmos.jsdos"
 echo ""
 echo "3. Access the game at:"

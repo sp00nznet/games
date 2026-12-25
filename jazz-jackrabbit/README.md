@@ -16,7 +16,7 @@ A holiday-themed edition of the award-winning platformer designed by Cliff Blesz
 ### Docker
 ```bash
 cd jazz-jackrabbit
-./scripts/download-game.sh
+../pack-game.sh jazz-jackrabbit /path/to/your/copy
 docker-compose up -d
 # Access at http://localhost:8082
 ```
@@ -36,7 +36,6 @@ bash lxc/proxmox-install.sh
 
 ## Resources
 
-- [Archive.org](https://archive.org/details/msdos_Jazz_Jackrabbit_-_Holiday_Hare_1995_1995)
 - [js-dos Documentation](https://js-dos.com/v7/build/)
 
 ## License

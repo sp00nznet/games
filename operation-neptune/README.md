@@ -17,8 +17,8 @@ Play the classic DOS educational game **Operation Neptune** (Super Solvers serie
 # Clone and enter directory
 cd operation-neptune
 
-# Download and prepare the game
-./scripts/download-game.sh
+# Pack your own copy of the game (a folder or a zip)
+../pack-game.sh operation-neptune /path/to/your/copy
 
 # Start with Docker Compose
 docker-compose up -d
@@ -61,14 +61,11 @@ Or manually:
 
 ## Getting the Game Files
 
-The game must be downloaded separately from Archive.org due to licensing:
-
-1. Visit: https://archive.org/details/msdos_Super_Solvers_Operation_Neptune_1990
-2. Download the ZIP file
-3. Use the provided script to create a js-dos bundle:
+Bring your own copy of the game: nothing is included or downloaded. From the
+repository's root, pack its folder (or a zip of it) into a js-dos bundle:
 
 ```bash
-./scripts/download-game.sh
+./pack-game.sh operation-neptune /path/to/your/copy
 ```
 
 Or manually create the bundle:
@@ -110,8 +107,6 @@ operation-neptune/
 ├── nginx.conf              # Nginx configuration
 ├── game/                   # Game files directory
 │   └── neptune.jsdos       # Game bundle (you provide this)
-├── scripts/
-│   └── download-game.sh    # Game download helper
 └── lxc/
     ├── create-lxc.sh       # LXC creation script
     ├── setup-inside-lxc.sh # In-container setup
@@ -169,10 +164,9 @@ Edit `lxc/create-lxc.sh` to customize:
 
 ## Resources
 
-- [Archive.org - Operation Neptune](https://archive.org/details/msdos_Super_Solvers_Operation_Neptune_1990)
 - [js-dos Documentation](https://js-dos.com/v7/build/)
 - [DOSBox Configuration](https://www.dosbox.com/wiki/Dosbox.conf)
 
 ## License
 
-This project provides the infrastructure to run DOS games in browsers. The game itself (Operation Neptune) is copyrighted by The Learning Company. Download from Archive.org for personal/educational use.
+This project provides the infrastructure to run DOS games in browsers. The game itself (Operation Neptune) is copyrighted by The Learning Company. Use your own copy.

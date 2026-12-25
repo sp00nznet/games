@@ -16,7 +16,7 @@ The third best-selling shareware game of all time! Created by James Schmalz and 
 ### Docker
 ```bash
 cd epic-pinball
-./scripts/download-game.sh
+../pack-game.sh epic-pinball /path/to/your/copy
 docker-compose up -d
 # Access at http://localhost:8083
 ```
@@ -37,7 +37,6 @@ bash lxc/proxmox-install.sh
 
 ## Resources
 
-- [Archive.org](https://archive.org/details/epicpin_202406)
 - [js-dos Documentation](https://js-dos.com/v7/build/)
 
 ## License

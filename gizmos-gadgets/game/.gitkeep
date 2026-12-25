@@ -1,2 +1,2 @@
 # This directory holds the game bundle (gizmos.jsdos)
-# Download the game from Archive.org and run scripts/download-game.sh
+# Make it from your own copy: ../pack-game.sh gizmos-gadgets <folder-or-zip>

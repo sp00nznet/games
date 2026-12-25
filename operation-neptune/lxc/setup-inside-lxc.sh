@@ -170,7 +170,7 @@ cat > "$WEB_DIR/index.html" << 'HTMLEOF'
     </main>
     <footer>
         <p>Powered by <a href="https://js-dos.com/" target="_blank">js-dos</a> |
-        Game from <a href="https://archive.org/details/neptune_202204" target="_blank">Internet Archive</a></p>
+        Bring your own copy of the game</p>
     </footer>
     <script src="https://js-dos.com/v7/build/releases/latest/js-dos/js-dos.js"></script>
     <link rel="stylesheet" href="https://js-dos.com/v7/build/releases/latest/js-dos/js-dos.css">
@@ -240,10 +240,10 @@ echo ""
 echo "=== Setup Complete ==="
 echo ""
 echo "Next steps:"
-echo "1. Download the game from Archive.org:"
-echo "   https://archive.org/details/msdos_Super_Solvers_Operation_Neptune_1990"
+echo "1. On your own machine, pack your copy of the game:"
+echo "   ./pack-game.sh operation-neptune <folder-or-zip>"
 echo ""
-echo "2. Create a .jsdos bundle and place it at:"
+echo "2. Put the .jsdos bundle at:"
 echo "   $WEB_DIR/game/neptune.jsdos"
 echo ""
 echo "3. Access the game at:"
